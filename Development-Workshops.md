@@ -6,3 +6,6 @@
 ## Meeting minutes
 
 ***
+### Technical Kick-off Workshop
+
+ * Doodle: https://doodle.com/poll/wti74v9k36vyf6ty
