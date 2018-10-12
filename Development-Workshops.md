@@ -9,7 +9,7 @@
 ### 2018-10-12
 
  * PTB software review only on base of compiled sw and documentation, no code review needed.
- * Optional tariff information need to be embedded in the data format to validate (complex) tariffs in the future.
+ * Optional tariff information needs to be embedded in the data format to validate (complex) tariffs in the future.
  * Optional a list of public keys + meta data (valid from, valid to, signed by) need to be embedded into the data format. Must allow to model a public key infrastructure.
  * Goal: manufacturer-dependent code separated in independent modules: stateless, single-value signature validation; overall validation, tariff check and visualization in common framework.
  * We do not need a dedicated API for backends as the software module can be integrated directly.
