@@ -6,6 +6,18 @@
 ## Meeting minutes
 
 ***
+### 2018-10-12
+
+ * PTB software review only on base of compiled sw and documentation, no code review needed
+ * Tariff information need to be emulated in the data format to validate complex tariffs in the future
+ * Goal: manufacturer-dependent code separated in independent modules: stateless, single-value signature validation; overall validation, tariff check and visualization in common framework
+ * We do not need a dedicated API for backends as the software module can be integrated directly 
+ * Next steps:
+   - Define API for signature-validation-modules @ahzf
+   - Define input data format @simonschllng
+   - Define software and format version concept
+
+***
 ### Technical Kick-off Workshop
 
  * Doodle: https://doodle.com/poll/wti74v9k36vyf6ty
