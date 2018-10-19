@@ -4,7 +4,28 @@
 * Place: https://appear.in/evse-ts
 
 ## Meeting minutes
+***
+### 2018-10-19
 
+ * Software should be completely Plug-In based
+   - list of meter values validation (alignment, sequence checks)
+   - tarriff validation
+   - other analysis
+   - visualization
+ * meter manufacturer should deliver meters together with a Plug-In for "list of meter values validation" to get the certification
+   - the Plug-In could be closed source (proprietary)
+ * existing data format will be used as base for enhancements:
+   - allow an array of meter values
+   - add tarriff information
+   - meta information
+ * next steps:
+   - define data format for input file (data to validate)
+   - define Plug-In API in general
+   - define Plug-In API for single extension points
+   - define workflow for Plug-In "list of meter values validation"
+   - define workflow for Plug-In "tarriff validation"
+
+***
 ***
 ### 2018-10-12
 
